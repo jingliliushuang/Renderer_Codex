@@ -1,0 +1,43 @@
+# system
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+
+# env / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# editor
+.vscode/
+.idea/
+
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+out/
+bin/
+obj/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# C# / Unity common
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+*.csproj
+*.sln
